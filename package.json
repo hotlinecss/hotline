@@ -21,7 +21,7 @@
   "homepage": "https://github.com/hotlinecss/hotline#readme",
   "devDependencies": {
     "css-mqpacker": "^7.0.0",
-    "gulp": "^3.9.1",
+    "gulp": "^5.0.1",
     "gulp-autoprefixer": "^6.0.0",
     "gulp-clean-css": "^3.9.4",
     "gulp-header": "^2.0.5",
